@@ -1,0 +1,69 @@
+{
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "spdxVersion": "SPDX-2.3",
+  "creationInfo": {
+    "created": "2025-08-18T07:12:55Z",
+    "creators": [
+      "Organization: NXP"
+    ],
+    "licenseListVersion": "3.20"
+  },
+  "name": "an-mcxa346-low-power-implementation-1.0",
+  "dataLicense": "CC0-1.0",
+  "documentNamespace": "https://nxp.com/spdx/67275137-02ce-4a65-8517-f6695a00d13b",
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-package-67275137-02ce-4a65-8517-f6695a00d13b",
+      "name": "an-mcxa346-low-power-implementation",
+      "versionInfo": "1.0",
+      "licenseConcluded": "(BSD-3-Clause)",
+      "licenseDeclared": "(BSD-3-Clause)",
+      "downloadLocation": "https://github.com/nxp-appcodehub/an-mcxa346-low-power-implementation",
+      "originator": "Organization: NXP",
+      "supplier": "NOASSERTION",
+      "comment": "This is the source code for AN14765, It provides low power implementation on MCXA345/346.\n",
+      "externalRefs": [],
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-package-1ffe6406-89b4-415b-9902-0d6549960424",
+      "name": "ARM-software/CMSIS_6",
+      "versionInfo": "v6.1.0",
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: arm-software",
+      "supplier": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:github/arm-software/cmsis_6@v6.1.0",
+          "referenceType": "purl"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "49c34cad-5a80-43be-b670-1679d1d1f637",
+          "referenceType": "BlackDuck-ComponentOrigin"
+        }
+      ],
+      "filesAnalyzed": false
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relationshipType": "DESCRIBES",
+      "relatedSpdxElement": "SPDXRef-package-67275137-02ce-4a65-8517-f6695a00d13b"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-67275137-02ce-4a65-8517-f6695a00d13b",
+      "relationshipType": "DYNAMIC_LINK",
+      "relatedSpdxElement": "SPDXRef-package-1ffe6406-89b4-415b-9902-0d6549960424"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-67275137-02ce-4a65-8517-f6695a00d13b",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-package-1ffe6406-89b4-415b-9902-0d6549960424"
+    }
+  ]
+}
